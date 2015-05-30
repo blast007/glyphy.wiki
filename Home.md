@@ -7,5 +7,4 @@ GLyphy instead represents the SDF using actual vectors submitted to the GPU. Thi
 This is a work in progress.
 
 See this video for insight to how GLyphy works:
-
-    http://vimeo.com/behdad/glyphy
+http://vimeo.com/behdad/glyphy
